@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="com.obiscr.chatgpt.settings.EasyCodeState">
+    <option name="projectFiles" value="$PROJECT_DIR$/cypress/e2e/spec.cy.js;C:/Users/Money/Workspace/automate-test_training_cypress/cypress/e2e/spec2.cy.js;C:/Users/Money/Workspace/automate-test_training_cypress/cypress/fixtures/example.json;C:/Users/Money/Workspace/automate-test_training_cypress/cypress/support/commands.js;C:/Users/Money/Workspace/automate-test_training_cypress/cypress/support/e2e.js;C:/Users/Money/Workspace/automate-test_training_cypress/cypress.config.js;C:/Users/Money/Workspace/automate-test_training_cypress/package-lock.json;C:/Users/Money/Workspace/automate-test_training_cypress/package.json;C:/Users/Money/Workspace/automate-test_training_cypress/readme.md" />
+  </component>
+</project>
